@@ -1,0 +1,11 @@
+pwd - print working directory, shows current path
+ls - list files and folders
+ls -l - long format, shows permissions and details
+ls -la - long format including hidden files
+cd - change directory
+mkdir - create a directory
+touch - create an empty file
+echo - print text to screen
+cat - display file contents
+> - redirect output to file (overwrite)
+>> - redirect output to file (append)
